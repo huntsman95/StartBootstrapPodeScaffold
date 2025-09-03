@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+{{> head}}
+<body class="d-flex flex-column min-vh-100">
+    {{> navbar}}
+    
+    <main class="flex-grow-1">
+        <div class="container-fluid mt-4">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="h2 mb-4">
+                        <i class="bi bi-house"></i> Welcome to {{PROJECT_TITLE}}
+                    </h1>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5 class="card-title mb-0">
+                                <i class="bi bi-info-circle"></i> Getting Started
+                            </h5>
+                        </div>
+                        <div class="card-body">
+                            <p class="card-text">
+                                Welcome to your new {{PROJECT_TITLE}} application! This is a Pode web application 
+                                built with Start Bootstrap theming.
+                            </p>
+                            <p class="card-text">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor 
+                                incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud 
+                                exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.
+                            </p>
+                            <a href="/about" class="btn btn-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5 class="card-title mb-0">
+                                <i class="bi bi-speedometer2"></i> Quick Stats
+                            </h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="d-flex justify-content-between">
+                                <span>Version:</span>
+                                <span class="badge bg-primary">{{version}}</span>
+                            </div>
+                            <hr>
+                            <div class="d-flex justify-content-between">
+                                <span>Status:</span>
+                                <span class="badge bg-success">Online</span>
+                            </div>
+                            <hr>
+                            <div class="d-flex justify-content-between">
+                                <span>Year:</span>
+                                <span>{{currentYear}}</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    {{> footer}}
+    {{> scripts}}
+</body>
+</html>

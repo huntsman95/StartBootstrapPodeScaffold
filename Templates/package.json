@@ -1,0 +1,22 @@
+{
+  "name": "{{PROJECT_NAME_LOWER}}",
+  "version": "1.0.0",
+  "description": "{{PROJECT_DESCRIPTION}}",
+  "main": "server.ps1",
+  "scripts": {
+    "start": "pwsh -File server.ps1",
+    "dev": "pwsh -File server.ps1"
+  },
+  "keywords": [
+    "pode",
+    "powershell",
+    "web-application",
+    "start-bootstrap",
+    "bootstrap"
+  ],
+  "author": "{{AUTHOR}}",
+  "license": "MIT",
+  "dependencies": {
+    "pode": ">=2.0.0"
+  }
+}

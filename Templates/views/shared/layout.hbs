@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html lang="en">
+{{> head}}
+<body class="d-flex flex-column min-vh-100">
+    {{> navbar}}
+    
+    <main class="flex-grow-1">
+        <div class="container-fluid mt-4">
+            {{{content}}}
+        </div>
+    </main>
+    
+    {{> footer}}
+    {{> scripts}}
+</body>
+</html>

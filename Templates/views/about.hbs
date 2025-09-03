@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+{{> head}}
+<body class="d-flex flex-column min-vh-100">
+    {{> navbar}}
+    
+    <main class="flex-grow-1">
+        <div class="container-fluid mt-4">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="h2 mb-4">
+                        <i class="bi bi-info-circle"></i> About {{PROJECT_TITLE}}
+                    </h1>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">About This Application</h5>
+                            <p class="card-text">
+                                This application was built using the Pode PowerShell web framework and 
+                                styled with Start Bootstrap themes.
+                            </p>
+                            <p class="card-text">
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis aute irure dolor 
+                                in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. 
+                                Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt 
+                                mollit anim id est laborum.
+                            </p>
+                            <h6>Features:</h6>
+                            <ul>
+                                <li>Responsive Bootstrap 5 design</li>
+                                <li>PowerShell Pode backend</li>
+                                <li>Handlebars templating</li>
+                                <li>Modern web standards</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5 class="card-title mb-0">
+                                <i class="bi bi-gear"></i> Technology Stack
+                            </h5>
+                        </div>
+                        <div class="card-body">
+                            <ul class="list-unstyled">
+                                <li><i class="bi bi-check-circle text-success"></i> PowerShell Pode</li>
+                                <li><i class="bi bi-check-circle text-success"></i> Bootstrap 5</li>
+                                <li><i class="bi bi-check-circle text-success"></i> Handlebars.NET</li>
+                                <li><i class="bi bi-check-circle text-success"></i> Bootstrap Icons</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    {{> footer}}
+    {{> scripts}}
+</body>
+</html>

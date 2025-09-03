@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+{{> head}}
+<body class="d-flex flex-column min-vh-100">
+    {{> navbar}}
+    
+    <main class="flex-grow-1">
+        <div class="container-fluid mt-4">
+            <div class="row">
+                <div class="col-12">
+                    <h1 class="h2 mb-4">
+                        <i class="bi bi-envelope"></i> Contact Us
+                    </h1>
+                </div>
+            </div>
+
+            <div class="row">
+                <div class="col-lg-8">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5 class="card-title mb-0">Send us a Message</h5>
+                        </div>
+                        <div class="card-body">
+                            <form>
+                                <div class="row mb-3">
+                                    <div class="col-md-6">
+                                        <label for="firstName" class="form-label">First Name</label>
+                                        <input type="text" class="form-control" id="firstName" required>
+                                    </div>
+                                    <div class="col-md-6">
+                                        <label for="lastName" class="form-label">Last Name</label>
+                                        <input type="text" class="form-control" id="lastName" required>
+                                    </div>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="email" class="form-label">Email Address</label>
+                                    <input type="email" class="form-control" id="email" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="subject" class="form-label">Subject</label>
+                                    <input type="text" class="form-control" id="subject" required>
+                                </div>
+                                <div class="mb-3">
+                                    <label for="message" class="form-label">Message</label>
+                                    <textarea class="form-control" id="message" rows="5" required></textarea>
+                                </div>
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="bi bi-send"></i> Send Message
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4">
+                    <div class="card">
+                        <div class="card-header">
+                            <h5 class="card-title mb-0">
+                                <i class="bi bi-geo-alt"></i> Contact Information
+                            </h5>
+                        </div>
+                        <div class="card-body">
+                            <div class="mb-3">
+                                <h6><i class="bi bi-envelope-fill"></i> Email</h6>
+                                <p class="text-muted">contact@example.com</p>
+                            </div>
+                            <div class="mb-3">
+                                <h6><i class="bi bi-telephone-fill"></i> Phone</h6>
+                                <p class="text-muted">+1 (555) 123-4567</p>
+                            </div>
+                            <div class="mb-3">
+                                <h6><i class="bi bi-geo-alt-fill"></i> Address</h6>
+                                <p class="text-muted">
+                                    123 Business Street<br>
+                                    City, State 12345<br>
+                                    United States
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    {{> footer}}
+    {{> scripts}}
+</body>
+</html>
